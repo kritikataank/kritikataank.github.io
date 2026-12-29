@@ -14,6 +14,7 @@ The design and structure of this academic site are inspired by:
 
 - **[academicpages/academicpages.github.io](https://github.com/academicpages/academicpages.github.io)** — Academic portfolio template for researchers and students.
 - **[lijie-hu/lijie-hu.github.io](https://github.com/lijie-hu/lijie-hu.github.io)** — Lijie Hu's academic homepage.
+- **[carollia99/virtual-library-guide](https://github.com/carollia99/virtual-library-guide/blob/main/virtual_library_build_guide.md)** — Virtual bookshelf design and 3D spine build guide.
 
 ---
 
